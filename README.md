@@ -5,10 +5,10 @@
 
 ### 🧠 Libraries and Frameworks
 
-[![NumPy](https://skillicons.dev/icons?i=numpy)](https://numpy.org/)
-[![Pandas](https://skillicons.dev/icons?i=pandas)](https://pandas.pydata.org/)
-[![Scikit-learn](https://skillicons.dev/icons?i=sklearn)](https://scikit-learn.org/)
-[![Streamlit](https://skillicons.dev/icons?i=streamlit)](https://streamlit.io/)
+<a href="https://numpy.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="55" height="55" alt="NumPy"/></a>
+<a href="https://pandas.pydata.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="55" height="55" alt="Pandas"/></a>
+<a href="https://scikit-learn.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="55" height="55" alt="Scikit-learn"/></a>
+<a href="https://streamlit.io/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/streamlit/streamlit-original.svg" width="55" height="55" alt="Streamlit"/></a>
 
 ### 🛠️ Tools and Technologies
 
