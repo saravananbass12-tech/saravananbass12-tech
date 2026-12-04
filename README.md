@@ -1,3 +1,10 @@
+### 💻 Programming Languages
+
+[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+[![C](https://skillicons.dev/icons?i=c)](https://en.cppreference.com/w/c)
+[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+
+
 ### 🛠️ Tools and Technologies
 
 [![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
