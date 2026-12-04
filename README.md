@@ -1,18 +1,8 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&duration=2000&pause=1000&color=00C853&center=true&vCenter=true&width=800&lines=%F0%9F%91%8B+Hi%2C+I'm+SARAVANAN+D;🤖+AI+Developer" alt="SARAVANAN D - AI Developer">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=2000&pause=1000&color=0A7E70&center=true&vCenter=true&width=800&lines=%F0%9F%91%8B+Hi%2C+I%27m+SARAVANAN+D;AI+Developer" alt="Hi, I'm SARAVANAN D - AI Developer">
 
-### 🤖 AI DEVELOPER | BUILDING INTELLIGENT APPLICATIONS
-
-<p>
-  Passionate about Artificial Intelligence, Python Development, and building innovative AI-powered applications.
-</p>
-
-<img src="https://img.shields.io/badge/Role-AI%20Developer-00C853?style=for-the-badge&logo=ai&logoColor=white">
-<img src="https://img.shields.io/badge/Focus-Artificial%20Intelligence-blue?style=for-the-badge">
-<img src="https://img.shields.io/badge/Status-Always%20Learning-orange?style=for-the-badge">
-
-<br><br>
+</div>
 
 ## 🌐 LET'S CONNECT
 
