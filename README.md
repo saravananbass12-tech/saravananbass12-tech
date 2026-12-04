@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=700&pause=21&color=0A7E70&center=true&vCenter=true&width=700&lines=%F0%9F%91%8B+Hi%2C+I'm+SARAVANAN+D" alt="Hi, I'm SARAVANAN .D">
-
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=34&duration=700&pause=21&color=0A7E70&center=true&vCenter=true&width=800&lines=%F0%9F%91%8B+Hi%2C+I'm+SARAVANAN+D;🤖+AI+Developer;💻+Python+Developer" alt="Hi, I'm SARAVANAN D - AI Developer">
 
 </div>
 
