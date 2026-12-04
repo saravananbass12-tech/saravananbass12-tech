@@ -1,9 +1,14 @@
 ### 💻 Programming Languages
 
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
-[![C](https://skillicons.dev/icons?i=c)](https://en.cppreference.com/w/c)
 [![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
 
+### 🧠 Libraries and Frameworks
+
+[![NumPy](https://skillicons.dev/icons?i=numpy)](https://numpy.org/)
+[![Pandas](https://skillicons.dev/icons?i=pandas)](https://pandas.pydata.org/)
+[![Scikit-learn](https://skillicons.dev/icons?i=sklearn)](https://scikit-learn.org/)
+[![Streamlit](https://skillicons.dev/icons?i=streamlit)](https://streamlit.io/)
 
 ### 🛠️ Tools and Technologies
 
