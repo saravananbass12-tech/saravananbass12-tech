@@ -3,9 +3,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=43&duration=1000&pause=500&color=00C853&center=true&vCenter=true&width=800&lines=%F0%9F%91%8B+Hi%2C+I'm+SARAVANAN+D;%F0%9F%A4%96+AI+Developer" alt="SARAVANAN D - AI Developer">
 
 </div>
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=saravananbass12-tech&label=Profile%20Views&color=0A7E70&style=for-the-badge" alt="Profile Views" />
-</p>
+
+
 ### 💻 Programming Languages
 
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
