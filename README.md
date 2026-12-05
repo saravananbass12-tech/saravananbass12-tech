@@ -5,6 +5,9 @@
 </div>
 
 
+  <img src="https://komarev.com/ghpvc/?username=saravananbass12-tech&label=Profile%20Views&color=0A7E70&style=for-the-badge" alt="Profile Views" />
+
+
 ### 💻 Programming Languages
 
 [![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
