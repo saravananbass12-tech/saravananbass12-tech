@@ -38,7 +38,9 @@
 
 ### 💻 LeetCode Profile
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/D-Saravanan/)
+<a href="https://leetcode.com/u/D-Saravanan/" target="_blank">
+  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" width="45" height="45"/>
+</a>
 
 ## 🌐 Let's Connect
 
