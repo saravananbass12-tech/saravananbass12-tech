@@ -44,13 +44,18 @@
 
 ## 🌐 Let's Connect
 
-
-[LinkedIn](https://www.linkedin.com/in/saravanan-d-226785371/) ([image](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin))
-
-[Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=saravananbass12@gmail.com) ([image](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail))
-
-[WhatsApp](https://wa.me/918610277272) ([image](https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp))
-
-[LeetCode](https://leetcode.com/u/D-Saravanan/) ([image](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white))
-
-
+<a href="https://www.linkedin.com/in/saravanan-d-226785371/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=saravananbass12@gmail.com" target="_blank">
+  <img src="https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail" alt="Gmail"/>
+</a>
+&nbsp;
+<a href="https://wa.me/918610277272" target="_blank">
+  <img src="https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp" alt="WhatsApp"/>
+</a>
+&nbsp;
+<a href="https://leetcode.com/u/D-Saravanan/" target="_blank">
+  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" width="45" height="45"/>
+</a>
