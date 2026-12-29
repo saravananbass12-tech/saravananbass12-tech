@@ -44,12 +44,13 @@
 
 ## 🌐 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/saravanan-d-226785371/)
 
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=saravananbass12@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/saravanan-d-226785371/) ([image](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin))
 
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp)](https://wa.me/918610277272)
+[Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=saravananbass12@gmail.com) ([image](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail))
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/D-Saravanan/)
+[WhatsApp](https://wa.me/918610277272) ([image](https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp))
+
+[LeetCode](https://leetcode.com/u/D-Saravanan/) ([image](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white))
 
 
