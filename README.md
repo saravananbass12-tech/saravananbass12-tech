@@ -44,14 +44,14 @@
 
 ## 🌐 Let's Connect
 
-\<a href="[https://www.linkedin.com/in/saravanan-d-226785371/](https://www.linkedin.com/in/saravanan-d-226785371/)" target="\_blank"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a> \&nbsp;\&nbsp;
+\<a href="[https://www.linkedin.com/in/saravanan-d-226785371/](https://www.linkedin.com/in/saravanan-d-226785371/)" target="\_blank">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a> \&nbsp;\&nbsp;
 
-\<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=saravananbass12@gmail.com](https://mail.google.com/mail/?view=cm\&fs=1\&to=saravananbass12@gmail.com)" target="\_blank"> \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail)" alt="Gmail"/> \</a> \&nbsp;\&nbsp;
+\<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=saravananbass12@gmail.com](https://mail.google.com/mail/?view=cm\&fs=1\&to=saravananbass12@gmail.com)" target="\_blank">   \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail)" alt="Gmail"/> \</a> \&nbsp;\&nbsp;
 
-\<a href="[https://wa.me/918610277272](https://wa.me/918610277272)" target="\_blank"> \<img src="[https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp](https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge\&logo=whatsapp)" alt="WhatsApp"/> \</a> \&nbsp;\&nbsp;
+\<a href="[https://wa.me/918610277272](https://wa.me/918610277272)" target="\_blank">   \<img src="[https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp](https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge\&logo=whatsapp)" alt="WhatsApp"/> \</a> \&nbsp;\&nbsp;
 
 \<a href="[https://leetcode.com/u/D-Saravanan/](https://leetcode.com/u/D-Saravanan/)" target="\_blank">
-\<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" alt="LeetCode"/>
+&#x20; \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" alt="LeetCode"/>
 \</a>
 
 
