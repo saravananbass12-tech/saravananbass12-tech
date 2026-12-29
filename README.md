@@ -56,8 +56,3 @@
   <img src="https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp" alt="WhatsApp"/>
 </a>
 &nbsp;
-<a href="https://leetcode.com/u/D-Saravanan/" target="_blank">
-  <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" width="45" height="45"/>
-</a>
-```rator/master/src/images/icons/Social/leet-code.svg" alt="LeetCode" width="45" height="45"/></a>
-</p>
