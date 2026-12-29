@@ -4,6 +4,12 @@
 
 </div>
 
+### 📄 My Resume
+
+<a href="YOUR_RESUME_LINK" target="_blank">
+  <img src="https://img.shields.io/badge/View_My_Resume-4285F4?style=for-the-badge&logo=googledocs&logoColor=white" alt="View My Resume"/>
+</a>
+
 
 ### 💻 Programming Languages
 
