@@ -3,7 +3,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=43&duration=700&pause=700&color=00C853&center=true&vCenter=true&width=800&lines=%F0%9F%91%8B+Hi%2C+I'm+SARAVANAN+D;%F0%9F%A4%96+AI+Developer" alt="SARAVANAN D - AI Developer">
 
 </div>
-<img src="https://komarev.com/ghpvc/?username=saravananbass12-tech&label=Profile%20Views&color=00C853&style=for-the-badge" alt="Profile Views" />
+<img src="https://komarev.com/ghpvc/?username=saravananbass12-tech&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+
 🔗 **Resume :**
 [Resume Link](https://drive.google.com/file/d/1ZX8nbRBqzuuk0Nwr50DuAMFmO3_SZRbs/view?usp=drive_link)
 
