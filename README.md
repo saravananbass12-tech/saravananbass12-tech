@@ -44,7 +44,14 @@
 
 ## 🌐 Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/saravanan-d-226785371/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=saravananbass12@gmail.com)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp)](https://wa.me/918610277272)
+\<a href="[https://www.linkedin.com/in/saravanan-d-226785371/](https://www.linkedin.com/in/saravanan-d-226785371/)" target="\_blank">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/> \</a> \&nbsp;\&nbsp;
+
+\<a href="[https://mail.google.com/mail/?view=cm&fs=1&to=saravananbass12@gmail.com](https://mail.google.com/mail/?view=cm\&fs=1\&to=saravananbass12@gmail.com)" target="\_blank">   \<img src="[https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Gmail-Contact-red?style=for-the-badge\&logo=gmail)" alt="Gmail"/> \</a> \&nbsp;\&nbsp;
+
+\<a href="[https://wa.me/918610277272](https://wa.me/918610277272)" target="\_blank">   \<img src="[https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge&logo=whatsapp](https://img.shields.io/badge/WhatsApp-Chat-green?style=for-the-badge\&logo=whatsapp)" alt="WhatsApp"/> \</a> \&nbsp;\&nbsp;
+
+\<a href="[https://leetcode.com/u/D-Saravanan/](https://leetcode.com/u/D-Saravanan/)" target="\_blank">
+&#x20; \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg)" width="45" height="45" alt="LeetCode"/>
+\</a>
+
 
