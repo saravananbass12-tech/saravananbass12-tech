@@ -6,7 +6,7 @@
 
 🔗 **Resume :**
 
-[Resume Link]([./Saravanan_Resume.pdf](https://drive.google.com/file/d/1ZX8nbRBqzuuk0Nwr50DuAMFmO3_SZRbs/view?usp=drive_link))
+[Resume Link]((https://drive.google.com/file/d/1ZX8nbRBqzuuk0Nwr50DuAMFmO3_SZRbs/view?usp=drive_link))
 
 ### 💻 Programming Languages
 
