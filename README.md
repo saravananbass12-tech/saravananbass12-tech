@@ -4,6 +4,8 @@
 
 </div>
 
+<img src="https://komarev.com/ghpvc/?username=saravananbass12-tech&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+
 🔗 **Resume :**
 [Resume Link](https://drive.google.com/file/d/1ZX8nbRBqzuuk0Nwr50DuAMFmO3_SZRbs/view?usp=drive_link)
 
